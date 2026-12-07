@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/webp" href="img/booth-hatchback-masked-960.webp"
-      imagesrcset="img/booth-hatchback-masked-640.webp 640w, img/booth-hatchback-masked-960.webp 960w, img/booth-hatchback-masked-1440.webp 1440w"
+      imagesrcset="img/booth-hatchback-masked-640.webp 640w, img/booth-hatchback-masked-800.webp 800w, img/booth-hatchback-masked-960.webp 960w, img/booth-hatchback-masked-1440.webp 1440w"
       imagesizes="(min-width: 960px) 56vw, 100vw" fetchpriority="high">
 <script type="application/ld+json">
 {
@@ -287,8 +287,8 @@ p{margin:0 0 1em}
 .visit-grid{display:grid;gap:28px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px}
 .facts{margin:20px 0 26px;display:grid;gap:16px}
-.facts>div{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
-.facts svg{width:22px;height:22px;color:var(--blue);margin-top:2px}
+.facts>div{position:relative;padding-left:40px}
+.facts svg{position:absolute;left:0;top:1px;width:22px;height:22px;color:var(--blue)}
 .facts dt{font-weight:600}
 .facts dd{margin:0;color:var(--muted)}
 .facts a{color:var(--ink)}
@@ -454,7 +454,7 @@ fieldset.f{border:0;padding:0;margin:0 0 18px;min-width:0}
     </div>
     <figure class="hero-photo">
       <img src="img/booth-hatchback-masked-960.webp"
-           srcset="img/booth-hatchback-masked-640.webp 640w, img/booth-hatchback-masked-960.webp 960w, img/booth-hatchback-masked-1440.webp 1440w"
+           srcset="img/booth-hatchback-masked-640.webp 640w, img/booth-hatchback-masked-800.webp 800w, img/booth-hatchback-masked-960.webp 960w, img/booth-hatchback-masked-1440.webp 1440w"
            sizes="(min-width: 960px) 56vw, 100vw" width="960" height="720" fetchpriority="high"
            alt="Grey hatchback masked off with yellow tape inside the Auto Body Repair paint booth">
       <figcaption class="tag">Inside our paint booth, 1410 Aldine Meadows Rd</figcaption>
@@ -508,21 +508,21 @@ fieldset.f{border:0;padding:0;margin:0 0 18px;min-width:0}
     </div>
     <ul class="svc-list">
       <li class="svc">
-        <img src="img/alfa-front-damage-640.webp" width="640" height="479" loading="lazy" alt="Red Alfa Romeo with front-end collision damage at the shop">
+        <img src="img/alfa-front-damage-640.webp" srcset="img/alfa-front-damage-320.webp 320w, img/alfa-front-damage-640.webp 640w" sizes="(min-width: 640px) 200px, 112px" width="640" height="479" loading="lazy" alt="Red Alfa Romeo with front-end collision damage at the shop">
         <div>
           <h3>Collision repair</h3>
           <p>Front ends, rear ends, doors and quarter panels. Damaged parts are repaired or replaced, then refinished to match the rest of the car.</p>
         </div>
       </li>
       <li class="svc">
-        <img src="img/lexus-frame-rack-640.webp" width="640" height="480" loading="lazy" alt="Lexus IS 250 clamped on the frame rack during repair">
+        <img src="img/lexus-frame-rack-640.webp" srcset="img/lexus-frame-rack-320.webp 320w, img/lexus-frame-rack-640.webp 640w" sizes="(min-width: 640px) 200px, 112px" width="640" height="480" loading="lazy" alt="Lexus IS 250 clamped on the frame rack during repair">
         <div>
           <h3>Frame repair</h3>
           <p>When an impact bends the structure, the car goes up on our frame rack and is pulled back into shape before any bodywork or paint.</p>
         </div>
       </li>
       <li class="svc">
-        <img src="img/painter-in-booth-640.webp" width="640" height="481" loading="lazy" alt="Painter spraying a bumper inside the paint booth">
+        <img src="img/painter-in-booth-640.webp" srcset="img/painter-in-booth-320.webp 320w, img/painter-in-booth-640.webp 640w" sizes="(min-width: 640px) 200px, 112px" width="640" height="481" loading="lazy" alt="Painter spraying a bumper inside the paint booth">
         <div>
           <h3>Painting</h3>
           <p>Full paint jobs, front ends, bumpers and single parts, sprayed inside our paint booth.</p>
@@ -530,7 +530,7 @@ fieldset.f{border:0;padding:0;margin:0 0 18px;min-width:0}
         </div>
       </li>
       <li class="svc">
-        <img src="img/bumper-primer-stand-480.webp" width="480" height="599" loading="lazy" alt="Bumper on a paint stand in primer, ready for color">
+        <img src="img/bumper-primer-stand-480.webp" srcset="img/bumper-primer-stand-320.webp 320w, img/bumper-primer-stand-480.webp 480w" sizes="(min-width: 640px) 200px, 112px" width="480" height="599" loading="lazy" alt="Bumper on a paint stand in primer, ready for color">
         <div>
           <h3>Touch ups</h3>
           <p>Scratches, scuffs and chipped paint. Quick touch up, master paint: small jobs get the same care as big ones.</p>
@@ -538,7 +538,7 @@ fieldset.f{border:0;padding:0;margin:0 0 18px;min-width:0}
         </div>
       </li>
       <li class="svc">
-        <img src="img/office-640.webp" width="640" height="479" loading="lazy" alt="The Auto Body Repair office with the chrome logo on the wall">
+        <img src="img/office-640.webp" srcset="img/office-320.webp 320w, img/office-640.webp 640w" sizes="(min-width: 640px) 200px, 112px" width="640" height="479" loading="lazy" alt="The Auto Body Repair office with the chrome logo on the wall">
         <div>
           <h3>Insurance claims</h3>
           <p>Insurance claims welcome. Tell us it’s a claim when you ask for your quote and we’ll help you with it.</p>
@@ -760,10 +760,10 @@ fieldset.f{border:0;padding:0;margin:0 0 18px;min-width:0}
       <div class="card">
         <h3>Auto Body Repair</h3>
         <dl class="facts">
-          <div><svg aria-hidden="true"><use href="#i-pin"/></svg><div><dt>Address</dt><dd>1410 Aldine Meadows Rd<br>Houston, TX 77032</dd></div></div>
-          <div><svg aria-hidden="true"><use href="#i-clock"/></svg><div><dt>Hours</dt><dd>[HOURS]<!-- TODO: opening hours --></dd></div></div>
-          <div><svg aria-hidden="true"><use href="#i-phone"/></svg><div><dt>Call or text</dt><dd><a href="tel:[PHONE]">[PHONE]</a><!-- TODO: [PHONE] --></dd></div></div>
-          <div><svg aria-hidden="true"><use href="#i-mail"/></svg><div><dt>Email</dt><dd><a href="mailto:026mdc@autobodyr.com">026mdc@autobodyr.com</a></dd></div></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg>Address</dt><dd>1410 Aldine Meadows Rd<br>Houston, TX 77032</dd></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-clock"/></svg>Hours</dt><dd>[HOURS]<!-- TODO: opening hours --></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-phone"/></svg>Call or text</dt><dd><a href="tel:[PHONE]">[PHONE]</a><!-- TODO: [PHONE] --></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</dt><dd><a href="mailto:026mdc@autobodyr.com">026mdc@autobodyr.com</a></dd></div>
         </dl>
         <div class="btns on-light">
           <a class="btn btn-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=1410+Aldine+Meadows+Rd%2C+Houston%2C+TX+77032" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
