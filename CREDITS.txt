@@ -1,0 +1,14 @@
+Auto Body Repair (Houston, TX) - image and asset credits
+
+Photos and video
+- Every photo and both videos on this site are the client's own, supplied by them
+  (shop photos, paint booth, jobs in progress) or taken from their own Facebook
+  profile (logo). No stock photos are used.
+- No Unsplash or Pexels images were needed, so none are listed.
+- The Facebook cover image (heavily edited sunset composite) was intentionally left out.
+
+Font
+- Saira by Omnibus-Type, SIL Open Font License 1.1 (self-hosted, subset: fonts/saira.woff2).
+
+Map
+- Google Maps embed (loaded lazily in the "Visit the shop" section).
